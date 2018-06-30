@@ -11,7 +11,7 @@
 - [Running](Running%20Heritrix%203.0%20and%203.1)
 - [Web-based User Interface](Web-based%20User%20Interface)
 - [Security Considerations](Security%20Considerations)
-- [Your First Crawl Job](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
+- [Your First Crawl](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
 - [Exiting Heritrix](Exiting%20Heritrix)
 - [Editing a Running Job](Editing%20a%20Running%20Job)
 - [FTP Support](FTP%20Support)
