@@ -1,6 +1,6 @@
-- [Heritrix](Heritrix)
--   [FAQs](FAQs)
--   [User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)
+***[Heritrix](Heritrix)***
+***[FAQs](FAQs)***
+***[User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)***
     -   [Introduction](Introduction)
     -   [System Requirements](System%20Requirements)
     -   [New Features in Heritrix 3.0 and
@@ -91,8 +91,8 @@
     -   [Multiple Machine Crawling](Multiple%20Machine%20Crawling)
     -   [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
     -   [Heritrix3 on Windows](Heritrix3%20on%20Windows)
--   [API Guide](Heritrix%203.x%20API%20Guide)
--   [Knowledge Base](Knowledge%20Base)
+***[API Guide](Heritrix%203.x%20API%20Guide)***
+***[Knowledge Base](Knowledge%20Base)***
     -   [Responsible Crawling](Responsible%20Crawling)
     -   [Adding URIs mid-crawl](Adding%20URIs%20mid-crawl)
     -   [Politeness parameters](Politeness%20parameters)
@@ -118,15 +118,15 @@
     -   [When taking a snapshot Heritrix renames
         crawl.log](When%20taking%20a%20snapshot%20Heritrix%20renames%20crawl.log)
     -   [YouTube](YouTube)
--   [Known Issues](Known%20Issues)
+***[Known Issues](Known%20Issues)***
     -   [Unresolved Javascript Extraction Issues](Unresolved%20Javascript%20Extraction%20Issues)
--   [Background Reading](Background%20Reading)
+***[Background Reading](Background%20Reading)***
     -   [ARC File Format](ARC%20File%20Format)
     -   [Internet Archive Crawler Requirements
         Analysis](Internet%20Archive%20Crawler%20Requirements%20Analysis)
--   [Users of Heritrix](Users%20of%20Heritrix)
--   [How To Crawl](How%20To%20Crawl)
--   [Development](Development)
+***[Users of Heritrix](Users%20of%20Heritrix)***
+***[How To Crawl](How%20To%20Crawl)***
+***[Development](Development)***
     -   [H3 Dev Notes for Crawl
         Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)
     -   [Development Notes](Development%20Notes)
