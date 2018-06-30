@@ -6,8 +6,7 @@
 ## Available Pages:
 
 -   [Heritrix](Heritrix)
-    ![](images/icons/contenttypes/home_page_16.png){width="16"
-    height="16"}
+    ![](images/icons/contenttypes/home_page_16.png)
     -   [FAQs](FAQs)
         -   [unexpected offsite content](unexpected%20offsite%20content)
 
