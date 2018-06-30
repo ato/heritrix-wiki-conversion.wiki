@@ -1,6 +1,4 @@
-![Heritrix logo](https://raw.githubusercontent.com/wiki/ato/heritrix-wiki-conversion/attachments/2800/16416894.gif)
-
-**[Heritrix](Heritrix)**
+[![Heritrix](https://raw.githubusercontent.com/wiki/ato/heritrix-wiki-conversion/attachments/2800/16416894.gif)](Heritrix)
 
 **[FAQs](FAQs)**
 
