@@ -1,3 +1,4 @@
+- [Heritrix](Heritrix)
 -   [FAQs](FAQs)
 -   [User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)
     -   [Introduction](Introduction)
