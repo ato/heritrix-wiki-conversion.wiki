@@ -1,11 +1,8 @@
 ![Heritrix logo](https://raw.githubusercontent.com/wiki/ato/heritrix-wiki-conversion/attachments/2800/16416894.gif)
 
-**[Heritrix](Heritrix)**
-
-**[FAQs](FAQs)**
-
+**[Heritrix](Heritrix)**\
+**[FAQs](FAQs)**\
 **[User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)**
-
 - [Introduction](Introduction)
 - [System Requirements](System%20Requirements)
 - [New Features in Heritrix 3.0 and 3.1](New%20Features%20in%20Heritrix%203.0%20and%203.1)
@@ -133,6 +130,7 @@
 - [ARC File Format](ARC%20File%20Format)
 - [Internet Archive Crawler Requirements
         Analysis](Internet%20Archive%20Crawler%20Requirements%20Analysis)
+
 **[Users of Heritrix](Users%20of%20Heritrix)**
 
 **[How To Crawl](How%20To%20Crawl)**
