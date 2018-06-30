@@ -1,7 +1,9 @@
 ![Heritrix logo](https://raw.githubusercontent.com/wiki/ato/heritrix-wiki-conversion/attachments/2800/16416894.gif)
 
-**[Heritrix](Heritrix)**\
-**[FAQs](FAQs)**\
+**[Heritrix](Heritrix)**
+
+**[FAQs](FAQs)**
+
 **[User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)**
 - [Introduction](Introduction)
 - [System Requirements](System%20Requirements)
