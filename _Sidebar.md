@@ -1,6 +1,9 @@
-***[Heritrix](Heritrix)***
-***[FAQs](FAQs)***
-***[User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)***
+## [Heritrix](Heritrix)
+
+**[FAQs](FAQs)**
+
+**[User Guide](Heritrix%203.0%20and%203.1%20User%20Guide)**
+
 - [Introduction](Introduction)
 - [System Requirements](System%20Requirements)
 - [New Features in Heritrix 3.0 and
