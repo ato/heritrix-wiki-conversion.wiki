@@ -5,157 +5,157 @@
 
 ## Available Pages:
 
--   [.bookmarks](.bookmarks)
 -   [Heritrix](Heritrix)
     ![](images/icons/contenttypes/home_page_16.png){width="16"
     height="16"}
     -   [FAQs](FAQs)
-        -   [unexpected offsite content](unexpected_offsite_content)
+        -   [unexpected offsite content](unexpected%20offsite%20content)
 
         <!-- -->
 
-        -   [crawl rate considerations](crawl_rate_considerations)
+        -   [crawl rate considerations](crawl%20rate%20considerations)
             -   [making a busy crawl go
-                faster](making_a_busy_crawl_go_faster)
+                faster](making%20a%20busy%20crawl%20go%20faster)
 
             <!-- -->
 
             -   [unexpectedly slow crawling on idle
-                crawler](unexpectedly_slow_crawling_on_idle_crawler)
+                crawler](unexpectedly%20slow%20crawling%20on%20idle%20crawler)
 
         <!-- -->
 
-        -   [using decide rules](using_decide_rules)
+        -   [using decide rules](using%20decide%20rules)
 
         <!-- -->
 
-        -   [collecting streaming content](collecting_streaming_content)
+        -   [collecting streaming
+            content](collecting%20streaming%20content)
 
         <!-- -->
 
-        -   [crawling JavaScript](crawling_JavaScript)
+        -   [crawling JavaScript](crawling%20JavaScript)
 
         <!-- -->
 
-        -   [handling web forms](handling_web_forms)
+        -   [handling web forms](handling%20web%20forms)
 
         <!-- -->
 
         -   [national or regional domain
-            scope](national_or_regional_domain_scope)
+            scope](national%20or%20regional%20domain%20scope)
 
         <!-- -->
 
-        -   [Contributing to Heritrix](Contributing_to_Heritrix)
+        -   [Contributing to Heritrix](Contributing%20to%20Heritrix)
 
     <!-- -->
 
-    -   [Current Releases](Current_Releases)
+    -   [Current Releases](Current%20Releases)
         -   [Release Notes - Heritrix
-            3.2.0](Release_Notes_-_Heritrix_3.2.0)
+            3.2.0](Release%20Notes%20-%20Heritrix%203.2.0)
 
         <!-- -->
 
-        -   [Release Notes - 1.14.4](Release_Notes_-_1.14.4)
+        -   [Release Notes - 1.14.4](Release%20Notes%20-%201.14.4)
 
     <!-- -->
 
-    -   [Older Releases](Older_Releases)
+    -   [Older Releases](Older%20Releases)
         -   [1.12.1](1.12.1)
             -   [Issues with 'Fix Version'
-                1.12.1](Issues_with_Fix_Version_1.12.1)
+                1.12.1](Issues%20with%20'Fix%20Version'%201.12.1)
 
             <!-- -->
 
-            -   [Release Notes - 1.12.1](Release_Notes_-_1.12.1)
+            -   [Release Notes - 1.12.1](Release%20Notes%20-%201.12.1)
 
         <!-- -->
 
         -   [1.12.0](1.12.0)
-            -   [Feature Notes - 1.12.0](Feature_Notes_-_1.12.0)
+            -   [Feature Notes - 1.12.0](Feature%20Notes%20-%201.12.0)
 
             <!-- -->
 
             -   [Issues with 'Fix Version'
-                1.12.0](Issues_with_Fix_Version_1.12.0)
+                1.12.0](Issues%20with%20'Fix%20Version'%201.12.0)
 
             <!-- -->
 
-            -   [Release Notes - 1.12.0](Release_Notes_-_1.12.0)
+            -   [Release Notes - 1.12.0](Release%20Notes%20-%201.12.0)
 
         <!-- -->
 
-        -   [Release Notes - 1.14.3](Release_Notes_-_1.14.3)
+        -   [Release Notes - 1.14.3](Release%20Notes%20-%201.14.3)
 
         <!-- -->
 
-        -   [Release Notes - 1.14.2](Release_Notes_-_1.14.2)
+        -   [Release Notes - 1.14.2](Release%20Notes%20-%201.14.2)
 
         <!-- -->
 
-        -   [Release Notes - 1.14.1](Release_Notes_-_1.14.1)
+        -   [Release Notes - 1.14.1](Release%20Notes%20-%201.14.1)
 
         <!-- -->
 
-        -   [Release Notes - 1.14.0](Release_Notes_-_1.14.0)
+        -   [Release Notes - 1.14.0](Release%20Notes%20-%201.14.0)
 
         <!-- -->
 
-        -   [Release Notes - 3.0.0](Release_Notes_-_3.0.0)
+        -   [Release Notes - 3.0.0](Release%20Notes%20-%203.0.0)
 
     <!-- -->
 
     -   [Heritrix3](Heritrix3)
         -   [Heritrix 3.0 and 3.1 User
-            Guide](Heritrix_3.0_and_3.1_User_Guide)
+            Guide](Heritrix%203.0%20and%203.1%20User%20Guide)
             -   [Introduction](Introduction)
 
             <!-- -->
 
-            -   [System Requirements](System_Requirements)
+            -   [System Requirements](System%20Requirements)
 
             <!-- -->
 
             -   [New Features in Heritrix 3.0 and
-                3.1](New_Features_in_Heritrix_3.0_and_3.1)
+                3.1](New%20Features%20in%20Heritrix%203.0%20and%203.1)
 
             <!-- -->
 
-            -   [Heritrix Installation](Heritrix_Installation)
+            -   [Heritrix Installation](Heritrix%20Installation)
 
             <!-- -->
 
-            -   [Heritrix Configuration](Heritrix_Configuration)
+            -   [Heritrix Configuration](Heritrix%20Configuration)
 
             <!-- -->
 
             -   [Running Heritrix 3.0 and
-                3.1](Running_Heritrix_3.0_and_3.1)
+                3.1](Running%20Heritrix%203.0%20and%203.1)
 
             <!-- -->
 
-            -   [Web-based User Interface](Web-based_User_Interface)
+            -   [Web-based User Interface](Web-based%20User%20Interface)
 
             <!-- -->
 
-            -   [Security Considerations](Security_Considerations)
+            -   [Security Considerations](Security%20Considerations)
 
             <!-- -->
 
             -   [A Quick Guide to Running Your First Crawl
-                Job](A_Quick_Guide_to_Running_Your_First_Crawl_Job)
+                Job](A%20Quick%20Guide%20to%20Running%20Your%20First%20Crawl%20Job)
 
             <!-- -->
 
-            -   [Exiting Heritrix](Exiting_Heritrix)
+            -   [Exiting Heritrix](Exiting%20Heritrix)
 
             <!-- -->
 
-            -   [Editing a Running Job](Editing_a_Running_Job)
+            -   [Editing a Running Job](Editing%20a%20Running%20Job)
 
             <!-- -->
 
-            -   [FTP Support](FTP_Support)
+            -   [FTP Support](FTP%20Support)
 
             <!-- -->
 
@@ -163,13 +163,13 @@
 
             <!-- -->
 
-            -   [Main Console Page](Main_Console_Page)
+            -   [Main Console Page](Main%20Console%20Page)
                 -   [Main Console Data Elements and
-                    Operations](Main_Console_Data_Elements_and_Operations)
+                    Operations](Main%20Console%20Data%20Elements%20and%20Operations)
 
             <!-- -->
 
-            -   [Browse Beans](Browse_Beans)
+            -   [Browse Beans](Browse%20Beans)
 
             <!-- -->
 
@@ -177,34 +177,35 @@
 
             <!-- -->
 
-            -   [Heritrix Output](Heritrix_Output)
+            -   [Heritrix Output](Heritrix%20Output)
 
             <!-- -->
 
-            -   [Common Heritrix Use Cases](Common_Heritrix_Use_Cases)
+            -   [Common Heritrix Use
+                Cases](Common%20Heritrix%20Use%20Cases)
                 -   [Archiving Rich-Media
-                    Content](Archiving_Rich-Media_Content)
+                    Content](Archiving%20Rich-Media%20Content)
 
                 <!-- -->
 
                 -   [Avoiding False Requests When Processing Certain
                     Types of
-                    Content](Avoiding_False_Requests_When_Processing_Certain_Types_of_Content)
+                    Content](Avoiding%20False%20Requests%20When%20Processing%20Certain%20Types%20of%20Content)
 
                 <!-- -->
 
                 -   [Avoiding Too Much Dynamic
-                    Content](Avoiding_Too_Much_Dynamic_Content)
+                    Content](Avoiding%20Too%20Much%20Dynamic%20Content)
 
                 <!-- -->
 
                 -   [Mirroring HTML Files
-                    Only](Mirroring_HTML_Files_Only)
+                    Only](Mirroring%20HTML%20Files%20Only)
 
                 <!-- -->
 
                 -   [Only Store Successful HTML
-                    Pages](Only_Store_Successful_HTML_Pages)
+                    Pages](Only%20Store%20Successful%20HTML%20Pages)
 
             <!-- -->
 
@@ -212,7 +213,7 @@
 
             <!-- -->
 
-            -   [Job Analysis](Job_Analysis)
+            -   [Job Analysis](Job%20Analysis)
                 -   [Logs](Logs)
 
                 <!-- -->
@@ -222,44 +223,45 @@
             <!-- -->
 
             -   [Configuring Jobs and
-                Profiles](Configuring_Jobs_and_Profiles)
+                Profiles](Configuring%20Jobs%20and%20Profiles)
 
             <!-- -->
 
-            -   [Processing Chains](Processing_Chains)
+            -   [Processing Chains](Processing%20Chains)
                 -   [Candidate Chain
-                    Processors](Candidate_Chain_Processors)
+                    Processors](Candidate%20Chain%20Processors)
 
                 <!-- -->
 
-                -   [Fetch Chain Processors](Fetch_Chain_Processors)
+                -   [Fetch Chain Processors](Fetch%20Chain%20Processors)
 
                 <!-- -->
 
                 -   [Disposition Chain
-                    Processors](Disposition_Chain_Processors)
+                    Processors](Disposition%20Chain%20Processors)
 
                 <!-- -->
 
-                -   [Processor Settings](Processor_Settings)
+                -   [Processor Settings](Processor%20Settings)
 
                 <!-- -->
 
-                -   [Statistics Tracking](Statistics_Tracking)
+                -   [Statistics Tracking](Statistics%20Tracking)
 
                 <!-- -->
 
                 -   [URI Canonicalization
-                    Rules](URI_Canonicalization_Rules)
+                    Rules](URI%20Canonicalization%20Rules)
 
             <!-- -->
 
             -   [Credentials](Credentials)
-                -   [Credential Store](Credential_Store)
+                -   [Credential Store](Credential%20Store)
 
                 <!-- -->
 
-                -   [HTML Form GET or POST](HTML_Form_GET_or_POST)
+                -   [HTML Form GET or
+                    POST](HTML%20Form%20GET%20or%20POST)
 
                 <!-- -->
 
@@ -268,61 +270,64 @@
                 <!-- -->
 
                 -   [RFC2617 (BASIC and DIGEST
-                    Auth)](RFC2617_BASIC_and_DIGEST_Auth_)
+                    Auth)](RFC2617%20(BASIC%20and%20DIGEST%20Auth))
 
             <!-- -->
 
-            -   [Creating Jobs and Profiles](Creating_Jobs_and_Profiles)
-                -   [Creating a Job](Creating_a_Job)
+            -   [Creating Jobs and
+                Profiles](Creating%20Jobs%20and%20Profiles)
+                -   [Creating a Job](Creating%20a%20Job)
 
                 <!-- -->
 
-                -   [Creating a Profile](Creating_a_Profile)
+                -   [Creating a Profile](Creating%20a%20Profile)
 
             <!-- -->
 
-            -   [Outside the User Interface](Outside_the_User_Interface)
-                -   [Crawl Recovery](Crawl_Recovery)
+            -   [Outside the User
+                Interface](Outside%20the%20User%20Interface)
+                -   [Crawl Recovery](Crawl%20Recovery)
 
                 <!-- -->
 
                 -   [Duplication Reduction
-                    Processors](Duplication_Reduction_Processors)
+                    Processors](Duplication%20Reduction%20Processors)
 
                 <!-- -->
 
-                -   [Unix Utility Scripts](Unix_Utility_Scripts)
+                -   [Unix Utility Scripts](Unix%20Utility%20Scripts)
 
             <!-- -->
 
             -   [A Quick Guide to Creating a
-                Profile](A_Quick_Guide_to_Creating_a_Profile)
+                Profile](A%20Quick%20Guide%20to%20Creating%20a%20Profile)
 
             <!-- -->
 
-            -   [Job Page](Job_Page)
-                -   [Job Page Data Elements](Job_Page_Data_Elements)
+            -   [Job Page](Job%20Page)
+                -   [Job Page Data
+                    Elements](Job%20Page%20Data%20Elements)
 
                 <!-- -->
 
-                -   [Job Page Operations](Job_Page_Operations)
+                -   [Job Page Operations](Job%20Page%20Operations)
 
             <!-- -->
 
             -   [Frontier](Frontier)
-                -   [Frontier Settings](Frontier_Settings)
+                -   [Frontier Settings](Frontier%20Settings)
 
                 <!-- -->
 
-                -   [Heritrix BdbFrontier](Heritrix_BdbFrontier)
+                -   [Heritrix BdbFrontier](Heritrix%20BdbFrontier)
 
             <!-- -->
 
-            -   [Spring Framework](Spring_Framework)
+            -   [Spring Framework](Spring%20Framework)
 
             <!-- -->
 
-            -   [Action Directory](Action_Directory)
+            -   [Action Directory](Action%20Directory)
 
             <!-- -->
 
@@ -331,19 +336,20 @@
             <!-- -->
 
             -   [Configuring Crawl Scope Using
-                DecideRules](Configuring_Crawl_Scope_Using_DecideRules)
+                DecideRules](Configuring%20Crawl%20Scope%20Using%20DecideRules)
 
             <!-- -->
 
-            -   [Whois Support](Whois_Support)
+            -   [Whois Support](Whois%20Support)
 
             <!-- -->
 
-            -   [Basic Crawl Job Settings](Basic_Crawl_Job_Settings)
+            -   [Basic Crawl Job
+                Settings](Basic%20Crawl%20Job%20Settings)
 
             <!-- -->
 
-            -   [Status Codes](Status_Codes)
+            -   [Status Codes](Status%20Codes)
 
             <!-- -->
 
@@ -351,302 +357,102 @@
 
             <!-- -->
 
-            -   [Multiple Machine Crawling](Multiple_Machine_Crawling)
+            -   [Multiple Machine
+                Crawling](Multiple%20Machine%20Crawling)
 
             <!-- -->
 
-            -   [Heritrix 3.x API Guide](Heritrix_3.x_API_Guide)
+            -   [Heritrix 3.x API Guide](Heritrix%203.x%20API%20Guide)
 
         <!-- -->
 
-        -   [Heritrix3 on Mac OS X](Heritrix3_on_Mac_OS_X)
+        -   [Heritrix3 on Mac OS X](Heritrix3%20on%20Mac%20OS%20X)
 
         <!-- -->
 
-        -   [Heritrix3 on Windows](Heritrix3_on_Windows)
+        -   [Heritrix3 on Windows](Heritrix3%20on%20Windows)
 
         <!-- -->
 
         -   [H3 Dev Notes for Crawl
-            Operators](H3_Dev_Notes_for_Crawl_Operators)
+            Operators](H3%20Dev%20Notes%20for%20Crawl%20Operators)
 
         <!-- -->
 
-        -   [Development Notes](Development_Notes)
+        -   [Development Notes](Development%20Notes)
             -   [Continuous Recrawling
-                Overview](Continuous_Recrawling_Overview)
+                Overview](Continuous%20Recrawling%20Overview)
                 -   [Continuous Recrawling Phase A Design
-                    Notes](Continuous_Recrawling_Phase_A_Design_Notes)
+                    Notes](Continuous%20Recrawling%20Phase%20A%20Design%20Notes)
                     -   [Frontier Unbundling Design
-                        Details](Frontier_Unbundling_Design_Details)
+                        Details](Frontier%20Unbundling%20Design%20Details)
 
                     <!-- -->
 
                     -   [Springified Heritrix Design
-                        Details](Springified_Heritrix_Design_Details)
+                        Details](Springified%20Heritrix%20Design%20Details)
 
                     <!-- -->
 
                     -   [Streamlined Checkpointing Design
-                        Details](Streamlined_Checkpointing_Design_Details)
+                        Details](Streamlined%20Checkpointing%20Design%20Details)
 
                 <!-- -->
 
                 -   [Continuous Recrawling Phase B Design
-                    Notes](Continuous_Recrawling_Phase_B_Design_Notes)
+                    Notes](Continuous%20Recrawling%20Phase%20B%20Design%20Notes)
 
                 <!-- -->
 
                 -   [Continuous Recrawling Phase C Design
-                    Notes](Continuous_Recrawling_Phase_C_Design_Notes)
+                    Notes](Continuous%20Recrawling%20Phase%20C%20Design%20Notes)
 
             <!-- -->
 
             -   [Conversion Tool From 1.x Settings
-                (plan)](Conversion_Tool_From_1.x_Settings_plan_)
+                (plan)](Conversion%20Tool%20From%201.x%20Settings%20(plan))
 
         <!-- -->
 
-        -   [Spring Crawl Configuration](Spring_Crawl_Configuration)
+        -   [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
 
     <!-- -->
 
     -   [Development](Development)
-        -   [Post-H3.1 Priorities](Post-H3.1_Priorities)
-
-        <!-- -->
-
-        -   [Build Box](Build_Box)
-
-        <!-- -->
-
-        -   [Heritrix wiki alpha-sorted
-            pagetree](Heritrix_wiki_alpha-sorted_pagetree)
-
-        <!-- -->
-
-        -   [Heritrix2](Heritrix2)
-            -   [2.0.0-alpha-2 Release
-                Notes](2.0.0-alpha-2_Release_Notes)
-
-            <!-- -->
-
-            -   [2.0.0-RC1 Release Notes](2.0.0-RC1_Release_Notes)
-
-            <!-- -->
-
-            -   [Setting up the new Heritrix in
-                Eclipse](Setting_up_the_new_Heritrix_in_Eclipse)
-
-            <!-- -->
-
-            -   [2.0.0 Release Notes](2.0.0_Release_Notes)
-
-            <!-- -->
-
-            -   [2.0 Tutorial](2.0_Tutorial)
-                -   [About this Tutorial](About_this_Tutorial)
-
-                <!-- -->
-
-                -   [Changes Since 1.x](Changes_Since_1.x)
-
-                <!-- -->
-
-                -   [Configuring a Crawl](Configuring_a_Crawl)
-
-                <!-- -->
-
-                -   [Downloading Heritrix](Downloading_Heritrix)
-
-                <!-- -->
-
-                -   [Installing Heritrix](Installing_Heritrix)
-
-                <!-- -->
-
-                -   [Known Issues in the Alpha
-                    Versions](Known_Issues_in_the_Alpha_Versions)
-
-                <!-- -->
-
-                -   [Running Heritrix](Running_Heritrix)
-
-                <!-- -->
-
-                -   [Using the Web User
-                    Interface](Using_the_Web_User_Interface)
-                    -   [Adding Seeds to a
-                        Profile](Adding_Seeds_to_a_Profile)
-
-                    <!-- -->
-
-                    -   [Associating SURTs with the
-                        Sheet](Associating_SURTs_with_the_Sheet)
-
-                    <!-- -->
-
-                    -   [Create a Sheet of
-                        Overrides](Create_a_Sheet_of_Overrides)
-
-                    <!-- -->
-
-                    -   [Launching and Monitoring the
-                        Crawl](Launching_and_Monitoring_the_Crawl)
-
-                    <!-- -->
-
-                    -   [Setting Operator
-                        Information](Setting_Operator_Information)
-
-                    <!-- -->
-
-                    -   [The Engine Screen](The_Engine_Screen)
-
-                    <!-- -->
-
-                    -   [The Home Screen](The_Home_Screen)
-
-            <!-- -->
-
-            -   [2.0.2 Release Notes](2.0.2_Release_Notes)
-
-            <!-- -->
-
-            -   [Bundled Libraries](Bundled_Libraries)
-
-            <!-- -->
-
-            -   [HOWTO Launch Heritrix](HOWTO_Launch_Heritrix)
-
-            <!-- -->
-
-            -   [Heritrix 2.0.0 First
-                Impressions](Heritrix_2.0.0_First_Impressions)
-                -   [Aaron Binns's first
-                    impressions](Aaron_Binns_s_first_impressions)
-
-            <!-- -->
-
-            -   [Moving to 2.x - for Crawl
-                Operators](Moving_to_2.x_-_for_Crawl_Operators)
-
-            <!-- -->
-
-            -   [Moving to 2.x - for
-                Developers](Moving_to_2.x_-_for_Developers)
-
-            <!-- -->
-
-            -   [Precedence Feature Notes](Precedence_Feature_Notes)
-
-            <!-- -->
-
-            -   [2.0.0-alpha-1 Release
-                Notes](2.0.0-alpha-1_Release_Notes)
-
-            <!-- -->
-
-            -   [1.x UI features](1.x_UI_features)
-
-            <!-- -->
-
-            -   [2.0.0-beta Release Notes](2.0.0-beta_Release_Notes)
-
-            <!-- -->
-
-            -   [Development and code
-                questions](Development_and_code_questions)
-
-            <!-- -->
-
-            -   [2.0.1 Release Notes](2.0.1_Release_Notes)
-
-            <!-- -->
-
-            -   [Offline PageRank Analysis
-                Notes](Offline_PageRank_Analysis_Notes)
-
-            <!-- -->
-
-            -   [2.x WebUI Documentation](2.x_WebUI_Documentation)
-                -   [page\_about\_crawler](page_about_crawler)
-
-                <!-- -->
-
-                -   [page\_copy](page_copy)
-
-                <!-- -->
-
-                -   [page\_delete\_uris](page_delete_uris)
-
-                <!-- -->
-
-                -   [page\_frontier\_import](page_frontier_import)
-
-                <!-- -->
-
-                -   [page\_home](page_home)
-
-                <!-- -->
-
-                -   [page\_job\_console](page_job_console)
-
-                <!-- -->
-
-                -   [page\_uri\_list](page_uri_list)
-
-            <!-- -->
-
-            -   [Settings Refactoring](Settings_Refactoring)
-                -   [Merge Progress](Merge_Progress)
-
-                <!-- -->
-
-                -   [Running the pjack\_settings
-                    Heritrix](Running_the_pjack_settings_Heritrix)
-
-            <!-- -->
-
-            -   [Heritrix 2 Web Services](Heritrix_2_Web_Services)
-                -   [Draft REST API](Draft_REST_API)
+        -   [Build Box](Build%20Box)
 
         <!-- -->
 
         -   [Potential
-            Cleanup-Refactorings](Potential_Cleanup-Refactorings)
+            Cleanup-Refactorings](Potential%20Cleanup-Refactorings)
 
         <!-- -->
 
         -   [Future Directions
-            Brainstorming](Future_Directions_Brainstorming)
-            -   [New Settings Web UI](New_Settings_Web_UI)
+            Brainstorming](Future%20Directions%20Brainstorming)
+            -   [New Settings Web UI](New%20Settings%20Web%20UI)
 
         <!-- -->
 
-        -   [Documentation Wishlist](Documentation_Wishlist)
+        -   [Documentation Wishlist](Documentation%20Wishlist)
 
         <!-- -->
 
         -   [Web Spam Detection for
-            Heritrix](Web_Spam_Detection_for_Heritrix)
+            Heritrix](Web%20Spam%20Detection%20for%20Heritrix)
 
         <!-- -->
 
-        -   [Community Calls](Community_Calls)
-
-        <!-- -->
-
-        -   [Style Guide](Style_Guide)
-            -   [Commit best practices](Commit_best_practices)
+        -   [Style Guide](Style%20Guide)
+            -   [Commit best practices](Commit%20best%20practices)
 
             <!-- -->
 
-            -   [Issue best practices](Issue_best_practices)
+            -   [Issue best practices](Issue%20best%20practices)
 
             <!-- -->
 
-            -   [Preserve toString()](Preserve_toString_)
+            -   [Preserve toString()](Preserve%20toString())
 
             <!-- -->
 
@@ -654,90 +460,90 @@
 
             <!-- -->
 
-            -   [Usable in Lynx](Usable_in_Lynx)
+            -   [Usable in Lynx](Usable%20in%20Lynx)
 
         <!-- -->
 
         -   [HOWTO Ship a Heritrix
-            Release](HOWTO_Ship_a_Heritrix_Release)
-            -   [Version Numbering](Version_Numbering)
+            Release](HOWTO%20Ship%20a%20Heritrix%20Release)
+            -   [Version Numbering](Version%20Numbering)
 
         <!-- -->
 
-        -   [Heritrix in Eclipse](Heritrix_in_Eclipse)
+        -   [Heritrix in Eclipse](Heritrix%20in%20Eclipse)
 
     <!-- -->
 
-    -   [Knowledge Base](Knowledge_Base)
-        -   [Responsible Crawling](Responsible_Crawling)
+    -   [Knowledge Base](Knowledge%20Base)
+        -   [Responsible Crawling](Responsible%20Crawling)
 
         <!-- -->
 
-        -   [Adding URIs mid-crawl](Adding_URIs_mid-crawl)
+        -   [Adding URIs mid-crawl](Adding%20URIs%20mid-crawl)
 
         <!-- -->
 
-        -   [Politeness parameters](Politeness_parameters)
+        -   [Politeness parameters](Politeness%20parameters)
 
         <!-- -->
 
         -   [BeanShell Script For Downloading
-            Video](BeanShell_Script_For_Downloading_Video)
+            Video](BeanShell%20Script%20For%20Downloading%20Video)
 
         <!-- -->
 
-        -   [crawl manifest](crawl_manifest)
+        -   [crawl manifest](crawl%20manifest)
 
         <!-- -->
 
-        -   [JVM Options](JVM_Options)
+        -   [JVM Options](JVM%20Options)
 
         <!-- -->
 
-        -   [Frontier queue budgets](Frontier_queue_budgets)
+        -   [Frontier queue budgets](Frontier%20queue%20budgets)
 
         <!-- -->
 
-        -   [BeanShell User Notes](BeanShell_User_Notes)
+        -   [BeanShell User Notes](BeanShell%20User%20Notes)
 
         <!-- -->
 
         -   [Facebook and Twitter
-            Scroll-down](Facebook_and_Twitter_Scroll-down)
+            Scroll-down](Facebook%20and%20Twitter%20Scroll-down)
 
         <!-- -->
 
         -   [Deduping (Duplication
-            Reduction)](Deduping_Duplication_Reduction_)
+            Reduction)](Deduping%20(Duplication%20Reduction))
 
         <!-- -->
 
         -   [Force speculative embed URIs into single
-            queue.](Force_speculative_embed_URIs_into_single_queue.)
+            queue.](Force%20speculative%20embed%20URIs%20into%20single%20queue.)
 
         <!-- -->
 
-        -   [Heritrix3 Useful Scripts](Heritrix3_Useful_Scripts)
+        -   [Heritrix3 Useful Scripts](Heritrix3%20Useful%20Scripts)
 
         <!-- -->
 
         -   [How-To Feed URLs in bulk to a
-            crawler](How-To_Feed_URLs_in_bulk_to_a_crawler)
+            crawler](How-To%20Feed%20URLs%20in%20bulk%20to%20a%20crawler)
 
         <!-- -->
 
         -   [MatchesListRegexDecideRule vs
-            NotMatchesListRegexDecideRule](MatchesListRegexDecideRule_vs_NotMatchesListRegexDecideRule)
+            NotMatchesListRegexDecideRule](MatchesListRegexDecideRule%20vs%20NotMatchesListRegexDecideRule)
 
         <!-- -->
 
-        -   [WARC (Web ARChive)](WARC_Web_ARChive_)
-            -   [ARC to WARC (to ARC)](ARC_to_WARC_to_ARC_)
+        -   [WARC (Web ARChive)](WARC%20(Web%20ARChive))
+            -   [ARC to WARC (to ARC)](ARC%20to%20WARC%20(to%20ARC))
 
         <!-- -->
 
         -   [When taking a snapshot Heritrix renames
-            crawl.log](When_taking_a_snapshot_Heritrix_renames_crawl.log)
+            crawl.log](When%20taking%20a%20snapshot%20Heritrix%20renames%20crawl.log)
 
         <!-- -->
 
@@ -745,528 +551,26 @@
 
     <!-- -->
 
-    -   [Known Issues](Known_Issues)
+    -   [Known Issues](Known%20Issues)
         -   [Unresolved Javascript Extraction
-            Issues](Unresolved_Javascript_Extraction_Issues)
+            Issues](Unresolved%20Javascript%20Extraction%20Issues)
 
     <!-- -->
 
-    -   [Background Reading](Background_Reading)
-        -   [ARC File Format](ARC_File_Format)
+    -   [Background Reading](Background%20Reading)
+        -   [ARC File Format](ARC%20File%20Format)
 
         <!-- -->
 
         -   [Internet Archive Crawler Requirements
-            Analysis](Internet_Archive_Crawler_Requirements_Analysis)
+            Analysis](Internet%20Archive%20Crawler%20Requirements%20Analysis)
 
     <!-- -->
 
-    -   [Users of Heritrix](Users_of_Heritrix)
-        -   [Expert User Summit, San Francisco, February
-            2010](Expert_User_Summit_San_Francisco_February_2010)
+    -   [Users of Heritrix](Users%20of%20Heritrix)
 
     <!-- -->
 
-    -   [Shared links](Shared_links)
+    -   [How To Crawl](How%20To%20Crawl)
 
-    <!-- -->
-
-    -   [File lists](File_lists)
-        -   [ddlbscrape](ddlbscrape)
-
-    <!-- -->
-
-    -   [Heritrix Primer](Heritrix_Primer)
-
-    <!-- -->
-
-    -   [How To Crawl](How_To_Crawl)
-
--   [AbstractFrontier](AbstractFrontier)
-    -   [AbstractFrontier controller](AbstractFrontier_controller)
-
-    <!-- -->
-
-    -   [AbstractFrontier delay-factor](AbstractFrontier_delay-factor)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        force-queue-assignment](AbstractFrontier_force-queue-assignment)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        inbound-queue-multiple](AbstractFrontier_inbound-queue-multiple)
-
-    <!-- -->
-
-    -   [AbstractFrontier logger-module](AbstractFrontier_logger-module)
-
-    <!-- -->
-
-    -   [AbstractFrontier manager](AbstractFrontier_manager)
-
-    <!-- -->
-
-    -   [AbstractFrontier max-delay-ms](AbstractFrontier_max-delay-ms)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        max-per-host-bandwidth-usage-kb-sec](AbstractFrontier_max-per-host-bandwidth-usage-kb-sec)
-
-    <!-- -->
-
-    -   [AbstractFrontier max-retries](AbstractFrontier_max-retries)
-
-    <!-- -->
-
-    -   [AbstractFrontier min-delay-ms](AbstractFrontier_min-delay-ms)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        outbound-queue-capacity](AbstractFrontier_outbound-queue-capacity)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        preference-embed-hops](AbstractFrontier_preference-embed-hops)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        queue-assignment-policy](AbstractFrontier_queue-assignment-policy)
-
-    <!-- -->
-
-    -   [AbstractFrontier recovery-dir](AbstractFrontier_recovery-dir)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        recovery-log-enabled](AbstractFrontier_recovery-log-enabled)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        retry-delay-seconds](AbstractFrontier_retry-delay-seconds)
-
-    <!-- -->
-
-    -   [AbstractFrontier rules](AbstractFrontier_rules)
-
-    <!-- -->
-
-    -   [AbstractFrontier scope](AbstractFrontier_scope)
-
-    <!-- -->
-
-    -   [AbstractFrontier scratch-dir](AbstractFrontier_scratch-dir)
-
-    <!-- -->
-
-    -   [AbstractFrontier seeds](AbstractFrontier_seeds)
-
-    <!-- -->
-
-    -   [AbstractFrontier server-cache](AbstractFrontier_server-cache)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        source-tag-seeds](AbstractFrontier_source-tag-seeds)
-
-    <!-- -->
-
-    -   [AbstractFrontier
-        total-bandwidth-usage-kb-sec](AbstractFrontier_total-bandwidth-usage-kb-sec)
-
--   [AdaptiveRevisitFrontier](AdaptiveRevisitFrontier)
-    -   [AdaptiveRevisitFrontier bdb](AdaptiveRevisitFrontier_bdb)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        controller](AdaptiveRevisitFrontier_controller)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        delay-factor](AdaptiveRevisitFrontier_delay-factor)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier dir](AdaptiveRevisitFrontier_dir)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        force-queue-assignment](AdaptiveRevisitFrontier_force-queue-assignment)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        host-valence](AdaptiveRevisitFrontier_host-valence)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        logger-module](AdaptiveRevisitFrontier_logger-module)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        max-delay-ms](AdaptiveRevisitFrontier_max-delay-ms)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        max-retries](AdaptiveRevisitFrontier_max-retries)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        min-delay-ms](AdaptiveRevisitFrontier_min-delay-ms)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        preference-embed-hops](AdaptiveRevisitFrontier_preference-embed-hops)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        queue-ignore-www](AdaptiveRevisitFrontier_queue-ignore-www)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        retry-delay](AdaptiveRevisitFrontier_retry-delay)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier seeds](AdaptiveRevisitFrontier_seeds)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        server-cache](AdaptiveRevisitFrontier_server-cache)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        uri-canonicalization-rules](AdaptiveRevisitFrontier_uri-canonicalization-rules)
-
-    <!-- -->
-
-    -   [AdaptiveRevisitFrontier
-        uri-uniq-filter](AdaptiveRevisitFrontier_uri-uniq-filter)
-
--   [AggressiveExtractorHTML](AggressiveExtractorHTML)
--   [ARCWriterProcessor](ARCWriterProcessor)
-    -   [ARCWriterProcessor path](ARCWriterProcessor_path)
--   [BaseQueuePrecedencePolicy](BaseQueuePrecedencePolicy)
-    -   [BaseQueuePrecedencePolicy
-        base-precedence](BaseQueuePrecedencePolicy_base-precedence)
--   [BaseUriPrecedencePolicy](BaseUriPrecedencePolicy)
-    -   [BaseUriPrecedencePolicy
-        base-precedence](BaseUriPrecedencePolicy_base-precedence)
--   [BdbFrontier](BdbFrontier)
-    -   [BdbFrontier bdb](BdbFrontier_bdb)
-
-    <!-- -->
-
-    -   [BdbFrontier
-        dump-pending-at-close](BdbFrontier_dump-pending-at-close)
-
--   [BeanShellDecideRule](BeanShellDecideRule)
--   [BeanShellProcessor](BeanShellProcessor)
 -   [CostUriPrecedencePolicy](CostUriPrecedencePolicy)
--   [CredentialStore](CredentialStore)
--   [DecideRule](DecideRule)
--   [ExperimentalWARCWriterProcessor](ExperimentalWARCWriterProcessor)
--   [Extractor](Extractor)
-    -   [Extractor
-        uri-error-logger-module](Extractor_uri-error-logger-module)
--   [ExtractorCSS](ExtractorCSS)
--   [ExtractorDOC](ExtractorDOC)
--   [ExtractorHTML](ExtractorHTML)
-    -   [ExtractorHTML
-        extract-javascript](ExtractorHTML_extract-javascript)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        extract-only-form-gets](ExtractorHTML_extract-only-form-gets)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        ignore-form-action-urls](ExtractorHTML_ignore-form-action-urls)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        ignore-unexpected-html](ExtractorHTML_ignore-unexpected-html)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        max-attr-name-length](ExtractorHTML_max-attr-name-length)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        max-attr-val-length](ExtractorHTML_max-attr-val-length)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        max-element-length](ExtractorHTML_max-element-length)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        overly-eager-link-detection](ExtractorHTML_overly-eager-link-detection)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        robots-honoring-policy](ExtractorHTML_robots-honoring-policy)
-
-    <!-- -->
-
-    -   [ExtractorHTML
-        treat-frames-as-embed-links](ExtractorHTML_treat-frames-as-embed-links)
-
--   [ExtractorHTTP](ExtractorHTTP)
--   [ExtractorImpliedURI](ExtractorImpliedURI)
--   [ExtractorJS](ExtractorJS)
--   [ExtractorPDF](ExtractorPDF)
--   [ExtractorSWF](ExtractorSWF)
--   [ExtractorUniversal](ExtractorUniversal)
--   [ExtractorURI](ExtractorURI)
--   [ExtractorXML](ExtractorXML)
--   [FetchDNS](FetchDNS)
--   [FetchFTP](FetchFTP)
--   [FetchHistoryProcessor](FetchHistoryProcessor)
--   [FetchHTTP](FetchHTTP)
-    -   [FetchHTTP accept-headers](FetchHTTP_accept-headers)
-
-    <!-- -->
-
-    -   [FetchHTTP cookie-storage](FetchHTTP_cookie-storage)
-
-    <!-- -->
-
-    -   [FetchHTTP credential-store](FetchHTTP_credential-store)
-
-    <!-- -->
-
-    -   [FetchHTTP default-encoding](FetchHTTP_default-encoding)
-
-    <!-- -->
-
-    -   [FetchHTTP digest-algorithm](FetchHTTP_digest-algorithm)
-
-    <!-- -->
-
-    -   [FetchHTTP digest-content](FetchHTTP_digest-content)
-
-    <!-- -->
-
-    -   [FetchHTTP fetch-bandwidth](FetchHTTP_fetch-bandwidth)
-
-    <!-- -->
-
-    -   [FetchHTTP http-proxy-host](FetchHTTP_http-proxy-host)
-
-    <!-- -->
-
-    -   [FetchHTTP http-proxy-port](FetchHTTP_http-proxy-port)
-
-    <!-- -->
-
-    -   [FetchHTTP ignore-cookies](FetchHTTP_ignore-cookies)
-
-    <!-- -->
-
-    -   [FetchHTTP local-address](FetchHTTP_local-address)
-
-    <!-- -->
-
-    -   [FetchHTTP max-length-bytes](FetchHTTP_max-length-bytes)
-
-    <!-- -->
-
-    -   [FetchHTTP midfetch-rules](FetchHTTP_midfetch-rules)
-
-    <!-- -->
-
-    -   [FetchHTTP
-        send-connection-close](FetchHTTP_send-connection-close)
-
-    <!-- -->
-
-    -   [FetchHTTP
-        send-if-modified-since](FetchHTTP_send-if-modified-since)
-
-    <!-- -->
-
-    -   [FetchHTTP send-if-none-match](FetchHTTP_send-if-none-match)
-
-    <!-- -->
-
-    -   [FetchHTTP send-range](FetchHTTP_send-range)
-
-    <!-- -->
-
-    -   [FetchHTTP send-referer](FetchHTTP_send-referer)
-
-    <!-- -->
-
-    -   [FetchHTTP server-cache](FetchHTTP_server-cache)
-
-    <!-- -->
-
-    -   [FetchHTTP sotimeout-ms](FetchHTTP_sotimeout-ms)
-
-    <!-- -->
-
-    -   [FetchHTTP timeout-seconds](FetchHTTP_timeout-seconds)
-
-    <!-- -->
-
-    -   [FetchHTTP trust-level](FetchHTTP_trust-level)
-
-    <!-- -->
-
-    -   [FetchHTTP user-agent-provider](FetchHTTP_user-agent-provider)
-
--   [FixupQueryStr](FixupQueryStr)
--   [HighestUriQueuePrecedencePolicy](HighestUriQueuePrecedencePolicy)
--   [HopsUriPrecedencePolicy](HopsUriPrecedencePolicy)
--   [HtmlFormCredential](HtmlFormCredential)
--   [HTTPContentDigest](HTTPContentDigest)
--   [LowercaseRule](LowercaseRule)
--   [MirrorWriterProcessor](MirrorWriterProcessor)
--   [PersistLoadProcessor](PersistLoadProcessor)
--   [PersistLogProcessor](PersistLogProcessor)
--   [PersistStoreProcessor](PersistStoreProcessor)
--   [PreloadedUriPrecedencePolicy](PreloadedUriPrecedencePolicy)
--   [Processor](Processor)
-    -   [Processor decide-rules](Processor_decide-rules)
-
-    <!-- -->
-
-    -   [Processor enabled](Processor_enabled)
-
--   [RegexRule](RegexRule)
--   [Rfc2617Credential](Rfc2617Credential)
--   [StripExtraSlashes](StripExtraSlashes)
--   [StripSessionCFIDs](StripSessionCFIDs)
--   [StripSessionIDs](StripSessionIDs)
--   [StripUserinfoRule](StripUserinfoRule)
--   [StripWWWNRule](StripWWWNRule)
--   [StripWWWRule](StripWWWRule)
--   [SuccessCountsQueuePrecedencePolicy](SuccessCountsQueuePrecedencePolicy)
-    -   [SuccessCountsQueuePrecedencePolicy
-        increment-counts](SuccessCountsQueuePrecedencePolicy_increment-counts)
--   [WorkQueueFrontier](WorkQueueFrontier)
-    -   [WorkQueueFrontier
-        balance-replenish-amount](WorkQueueFrontier_balance-replenish-amount)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier cost-policy](WorkQueueFrontier_cost-policy)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        error-penalty-amount](WorkQueueFrontier_error-penalty-amount)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier hold-queues](WorkQueueFrontier_hold-queues)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        precedence-floor](WorkQueueFrontier_precedence-floor)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        queue-precedence-policy](WorkQueueFrontier_queue-precedence-policy)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        queue-total-budget](WorkQueueFrontier_queue-total-budget)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        snooze-long-ms](WorkQueueFrontier_snooze-long-ms)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        uri-precedence-policy](WorkQueueFrontier_uri-precedence-policy)
-
-    <!-- -->
-
-    -   [WorkQueueFrontier
-        uri-uniq-filter](WorkQueueFrontier_uri-uniq-filter)
-
--   [WriterPoolProcessor](WriterPoolProcessor)
-    -   [WriterPoolProcessor compress](WriterPoolProcessor_compress)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor directory](WriterPoolProcessor_directory)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        max-size-bytes](WriterPoolProcessor_max-size-bytes)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        metadata-provider](WriterPoolProcessor_metadata-provider)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        pool-max-active](WriterPoolProcessor_pool-max-active)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        pool-max-wait](WriterPoolProcessor_pool-max-wait)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor prefix](WriterPoolProcessor_prefix)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        server-cache](WriterPoolProcessor_server-cache)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        skip-identical-digests](WriterPoolProcessor_skip-identical-digests)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor suffix](WriterPoolProcessor_suffix)
-
-    <!-- -->
-
-    -   [WriterPoolProcessor
-        total-bytes-to-write](WriterPoolProcessor_total-bytes-to-write)

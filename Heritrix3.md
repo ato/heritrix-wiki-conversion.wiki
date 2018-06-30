@@ -2,8 +2,8 @@
 
 Heritrix3 (or 'H3' for short) refers to releases 3.0 and up of Heritrix.
 
-The official [Heritrix 3.0.0 Release](Release_Notes_-_3.0.0) is now
-available (December 2009).
+The official [Heritrix 3.0.0 Release](Release%20Notes%20-%203.0.0) is
+now available (December 2009).
 
 Future releases planned on the H3 line are a 3.0.1 patch release with
 minor fixes and enhancements in the first half of 2010, and a 3.2.0
@@ -12,8 +12,9 @@ crawling, and large-scale crawling.
 
 Available Heritrix3 documentation includes:
 
--   [Heritrix 3.0 and 3.1 User Guide](Heritrix_3.0_and_3.1_User_Guide) 
--   [Heritrix 3.x API Guide](Heritrix_3.x_API_Guide)
+-   [Heritrix 3.0 and 3.1 User
+    Guide](Heritrix%203.0%20and%203.1%20User%20Guide) 
+-   [Heritrix 3.x API Guide](Heritrix%203.x%20API%20Guide)
 
 The 3.X releases have a new Spring-container-based configuration system
 and web-service-only browser and remote-control interface.
@@ -228,7 +229,7 @@ then the 'testjob' summary page will be at:
 
 ### Spring-based Crawl Job Configuration
 
-See also: [Spring Crawl Configuration](Spring_Crawl_Configuration)
+See also: [Spring Crawl Configuration](Spring%20Crawl%20Configuration)
 
 Currently, configuring a job involves editing the Spring 'beans'
 configuration file(s) which describe how to assemble a crawler from all
@@ -292,4 +293,4 @@ configuration bean names or 'bean paths'.
 
 The latest functional additions and changes of interest to test-version
 users are described at [H3 Dev Notes for Crawl
-Operators.](H3_Dev_Notes_for_Crawl_Operators)
+Operators.](H3%20Dev%20Notes%20for%20Crawl%20Operators)

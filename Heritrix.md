@@ -81,7 +81,7 @@ For more details see
 
 Heritrix 3.2.0 final release is now available. See the following Release
 Notes page on the project wiki for full details: [Release Notes -
-Heritrix 3.2.0](Release_Notes_-_Heritrix_3.2.0)
+Heritrix 3.2.0](Release%20Notes%20-%20Heritrix%203.2.0)
 
 Binary (-dist) and source (-src) distributions are available at:
 <http://builds.archive.org/maven2/org/archive/heritrix/heritrix/3.2.0/>
@@ -100,7 +100,7 @@ Heritrix release 1.14.4 is now available at Sourceforge:
 
 This is a 'micro' release with small bug fixes and improvements. Online
 release notes for 1.14.4 with a list of issues addressed are available
-at: [Release Notes - 1.14.4](Release_Notes_-_1.14.4)
+at: [Release Notes - 1.14.4](Release%20Notes%20-%201.14.4)
 
 Project bug/issue tracking For Heritrix is in a JIRA-based system:
 <http://webteam.archive.org/jira/browse/HER>  
@@ -114,8 +114,8 @@ adding/updating/improving project wiki pages.
 # Documentation
 
 For starting with Heritrix3, the [Heritrix 3.0 and 3.1 User
-Guide](Heritrix_3.0_and_3.1_User_Guide) provides getting-started and
-reference information.
+Guide](Heritrix%203.0%20and%203.1%20User%20Guide) provides
+getting-started and reference information.
 
 Javadoc API documentation, which also serves as the canonical
 documentation for crawl operators on configuration of built-in modules:
@@ -141,7 +141,7 @@ with Heritrix, especially 1.14.4.
 There is a FAQ from the 1.x era:
 <http://archive-crawler.sourceforge.net/faq.html>
 
-The [Knowledge Base](Knowledge_Base) contains topical articles
+The [Knowledge Base](Knowledge%20Base) contains topical articles
 documenting parts of the crawler and common problems or usage scenarios.
 
 For developers, the 1.x-based [Heritrix Developer Manual](index)
@@ -150,7 +150,7 @@ purposes, though of course the source code itself, which is fairly
 well-commented, is the best guide.
 
 For future documentation improvements, we have a [Documentation
-Wishlist](Documentation_Wishlist).
+Wishlist](Documentation%20Wishlist).
 
 [An Introduction to
 Heritrix](https://webarchive.jira.com/wiki/download/attachments/5441/Mohr-et-al-2004.pdf)
