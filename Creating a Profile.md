@@ -14,7 +14,7 @@ Profiles](https://webarchive.jira.com/wiki/display/Heritrix/Configuring+Jobs+and
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [copyprofile.png](attachments/5735655/5865606.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [profilemake.png](attachments/5735655/5865659.png) (image/png)  

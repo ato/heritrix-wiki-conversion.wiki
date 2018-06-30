@@ -34,14 +34,14 @@ screen and click the "create" button.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [copyjob.png](attachments/5735651/5865605.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [createnewjob.png](attachments/5735651/5865660.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [createjobbasedonprofile.png](attachments/5735651/5865661.png)
 (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [mainconsolenewjob.png](attachments/5735651/5865662.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [createnewjobdefault.png](attachments/5735651/5865663.png) (image/png)  

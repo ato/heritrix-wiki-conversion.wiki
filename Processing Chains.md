@@ -22,6 +22,6 @@ order in which they are listed in the `crawler-beans.cxml` file.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [HeritrixProcessorChains.png](attachments/5735694/5865609.png)
 (image/png)  

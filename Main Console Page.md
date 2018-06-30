@@ -6,7 +6,7 @@ page lists all the jobs and profiles.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [mainconsole.png](attachments/5735662/5865642.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [mainconsole.png](attachments/5735662/5865607.png) (image/png)  

@@ -15,13 +15,13 @@ below shows the display after clicking on the seeds bean.
 
 ## Attachments:
 
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [beanbrowser.png](attachments/5735725/5865610.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [bb.png](attachments/5735725/5865611.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [browsebeans.png](attachments/5735725/5865655.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [browseseeds.png](attachments/5735725/5865656.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"}
+![](images/icons/bullet_blue.gif)
 [editbean.png](attachments/5735725/5865657.png) (image/png)  
